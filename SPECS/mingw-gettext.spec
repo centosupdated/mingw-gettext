@@ -11,7 +11,7 @@ URL:       http://www.gnu.org/software/gettext/
 Source0:   http://ftp.gnu.org/pub/gnu/gettext/gettext-%{version}.tar.gz
 
 BuildArch: noarch
-ExclusiveArch: %{ix86} x86_64
+ExclusiveArch: %{ix86} x86_64 %{arm}
 
 BuildRequires: mingw32-filesystem >= 95
 BuildRequires: mingw32-gcc
